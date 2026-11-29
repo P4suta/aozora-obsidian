@@ -101,7 +101,7 @@ COPY --from=wasm-builder /out/pkg /pkg
 ##############################################################################
 # Stage: bun-base — Bun image + just + git
 ##############################################################################
-FROM docker.io/library/node:24-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS node-runtime
+FROM docker.io/library/node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS node-runtime
 
 FROM oven/bun:${BUN_VERSION}-debian AS bun-base
 COPY --from=node-runtime /usr/local/bin/node /usr/local/bin/node
